@@ -88,7 +88,7 @@ NODE_ENV=production PGLITE_DATA_DIR=/tmp/joj-demo SEED_DEMO_DATA=true pnpm start
 # puis http://localhost:3000 : le front et l'API (/api) sur le même port
 ```
 
-Le dépôt est un monorepo pnpm : `apps/api` (NestJS, Drizzle, un module `trips` découpé en `domain/`, `application/`, `infra/`, `http/`), `apps/web` (React, Vite, TanStack Router et Query) et `packages/shared` (schémas Zod communs à l'API et au front). Les conventions sont dans [`CLAUDE.md`](CLAUDE.md).
+Le dépôt est un monorepo pnpm : `apps/api` (NestJS, Drizzle, un module `trips` découpé en `domain/`, `application/`, `infra/`, `http/`), `apps/web` (React, Vite, TanStack Router et Query) et `packages/shared` (schémas Zod communs à l'API et au front).
 
 ## Déployer sur Render
 

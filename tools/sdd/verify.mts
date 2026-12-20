@@ -5,7 +5,7 @@
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import type { WorkspacePackage } from '../../.claude/hooks/stop-check-core.mts';
+import type { WorkspacePackage } from './lib/stop-check-core.mts';
 import { PROJECT_DIR } from './lib/project.mts';
 import { run } from './lib/run.mts';
 import { verifyCommands } from './lib/verify-plan.mts';

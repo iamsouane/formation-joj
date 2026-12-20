@@ -7,7 +7,7 @@ import {
   type CheckCommand,
   checkCommands,
   type WorkspacePackage,
-} from '../../../.claude/hooks/stop-check-core.mts';
+} from './stop-check-core.mts';
 
 const TOOLS_DIR = 'tools/sdd/';
 /** Fichiers que Vitest sait relier à des tests : le code des packages et des hooks. */

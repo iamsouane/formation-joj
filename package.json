@@ -12,7 +12,7 @@
     "lint": "oxlint",
     "format": "oxfmt .",
     "format:check": "oxfmt --check .",
-    "typecheck": "pnpm -r typecheck && tsc -p .claude/hooks && tsc -p tools/sdd",
+    "typecheck": "pnpm -r typecheck && tsc -p tools/sdd",
     "db:generate": "pnpm --filter @joj/api db:generate",
     "db:seed": "pnpm --filter @joj/api db:seed",
     "db:reset": "pnpm --filter @joj/api db:reset",

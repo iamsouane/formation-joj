@@ -8,4 +8,6 @@ coverage/
 apps/api/.data/
 .vite/
 .DS_Store
-.claude/settings.local.json
+# Configuration locale de l'assistant de code : non versionnée
+.claude/
+CLAUDE.md

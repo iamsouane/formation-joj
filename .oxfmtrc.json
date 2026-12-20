@@ -6,7 +6,6 @@
     "pnpm-lock.yaml",
     "apps/web/src/routeTree.gen.ts",
     "apps/api/migrations/**",
-    ".claude/skills/frontend-design/**",
-    ".claude/skills/design-motion-principles/**"
+    ".claude/**"
   ]
 }

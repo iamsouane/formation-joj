@@ -8,5 +8,5 @@
     "moduleResolution": "nodenext",
     "types": ["node"]
   },
-  "include": ["**/*.mts", "../../.claude/hooks/stop-check-core.mts"]
+  "include": ["**/*.mts"]
 }
